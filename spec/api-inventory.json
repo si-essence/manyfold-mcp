@@ -1,0 +1,246 @@
+{
+  "project": "manyfold3d/manyfold",
+  "version": "0.154.3",
+  "license": "AGPL-3.0",
+  "commit": "adce31e41a1c32b97bc9ea859e4dd6ffeae91ed6",
+  "root": "app/api/v0/openapi.json",
+  "sourceSha256": "7ca71106280aac4af8172bdc8c46966c0cdc9a87f753fe03f1ca08899314c0e1",
+  "routeTreeSha256": "4148a2f77109b51053850eb674a93ca155411b664541b8ffca374f872a9c88cf",
+  "extractor": "Hand-written route facts from manyfold3d/manyfold v0.154.3 (method, path, our operation id). Purposes are original. The OpenAPI document, Rails source, and docs text are not copied into this package. scripts/gen-operations.mjs maps or excludes every inventory route.",
+  "files": [
+    {
+      "path": "app/api/v0/openapi.json",
+      "sha256": "7ca71106280aac4af8172bdc8c46966c0cdc9a87f753fe03f1ca08899314c0e1"
+    },
+    {
+      "path": "config/routes.rb",
+      "sha256": "2e77a748d05a3fc2188b757e14b3bba9cb98f09b6e576d30b7f7ca8150b5d29b"
+    },
+    {
+      "path": "config/routes/oauth.rb",
+      "sha256": "c4316fc94fc2025ffea7fbbdc511b2e425a9eb81a2a2ffeb357a41f794e219d0"
+    },
+    {
+      "path": "config/routes/upload.rb",
+      "sha256": "4b857960c6a54b37cd61e6daccdf05134cd175b65e66bbf671c4d0a2f1d90361"
+    }
+  ],
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/.well-known/nodeinfo",
+      "operationId": "discoverNodeinfo",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "GET",
+      "path": "/nodeinfo/2.0",
+      "operationId": "getNodeinfo",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "GET",
+      "path": "/oembed",
+      "operationId": "getOembed",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "GET",
+      "path": "/collections/{id}.oembed",
+      "operationId": "getCollectionOembed",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "GET",
+      "path": "/creators/{id}.oembed",
+      "operationId": "getCreatorOembed",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "GET",
+      "path": "/models/{id}.oembed",
+      "operationId": "getModelOembed",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "GET",
+      "path": "/collections",
+      "operationId": "listCollections",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "POST",
+      "path": "/collections",
+      "operationId": "createCollection",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "GET",
+      "path": "/collections/{id}",
+      "operationId": "getCollection",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "PATCH",
+      "path": "/collections/{id}",
+      "operationId": "updateCollection",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "DELETE",
+      "path": "/collections/{id}",
+      "operationId": "deleteCollection",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "GET",
+      "path": "/creators",
+      "operationId": "listCreators",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "POST",
+      "path": "/creators",
+      "operationId": "createCreator",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "GET",
+      "path": "/creators/{id}",
+      "operationId": "getCreator",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "PATCH",
+      "path": "/creators/{id}",
+      "operationId": "updateCreator",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "DELETE",
+      "path": "/creators/{id}",
+      "operationId": "deleteCreator",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "GET",
+      "path": "/creators/{creator_id}/groups",
+      "operationId": "listGroups",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "POST",
+      "path": "/creators/{creator_id}/groups",
+      "operationId": "createGroup",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "GET",
+      "path": "/creators/{creator_id}/groups/{id}",
+      "operationId": "getGroup",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "PATCH",
+      "path": "/creators/{creator_id}/groups/{id}",
+      "operationId": "updateGroup",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "DELETE",
+      "path": "/creators/{creator_id}/groups/{id}",
+      "operationId": "deleteGroup",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "POST",
+      "path": "/models/{model_id}/model_files",
+      "operationId": "createModelFile",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "GET",
+      "path": "/models/{model_id}/model_files/{id}",
+      "operationId": "getModelFile",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "PATCH",
+      "path": "/models/{model_id}/model_files/{id}",
+      "operationId": "updateModelFile",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "DELETE",
+      "path": "/models/{model_id}/model_files/{id}",
+      "operationId": "deleteModelFile",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "GET",
+      "path": "/models/{model_id}/raw/{filename}",
+      "operationId": "getRawFile",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "PUT",
+      "path": "/models/{model_id}/raw/{filename}",
+      "operationId": "replaceRawFile",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "GET",
+      "path": "/models",
+      "operationId": "listModels",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "POST",
+      "path": "/models",
+      "operationId": "createModel",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "GET",
+      "path": "/models/{id}",
+      "operationId": "getModel",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "PATCH",
+      "path": "/models/{id}",
+      "operationId": "updateModel",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "DELETE",
+      "path": "/models/{id}",
+      "operationId": "deleteModel",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "OPTIONS",
+      "path": "/upload",
+      "operationId": "uploadOptions",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "POST",
+      "path": "/upload",
+      "operationId": "createUpload",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "HEAD",
+      "path": "/upload/{id}",
+      "operationId": "uploadStatus",
+      "sourceFile": "app/api/v0/openapi.json"
+    },
+    {
+      "method": "PATCH",
+      "path": "/upload/{id}",
+      "operationId": "uploadBytes",
+      "sourceFile": "app/api/v0/openapi.json"
+    }
+  ]
+}
